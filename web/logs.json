@@ -1,6 +1,14 @@
 {
-  "generated_at_utc": "2026-12-16T23:05:16.722648+00:00",
+  "generated_at_utc": "2026-12-17T20:35:30.186591+00:00",
   "records": [
+    {
+      "date": "2026-12-17",
+      "log_path": "logs/2026/12/2026-12-17.md",
+      "mood_record": "Don't cross the streams.",
+      "zh_diary": "今天是2026-12-17，一个淡淡阳光洒进窗台的日子。桐雾（Kiri）翻着今天收集的小碎片，「The symbol on the \"pound\" key (#) is called an octothorpe..」——这是我今天最想记住的一句话。安静地度过一天，也是一种了不起的事。",
+      "translated_diary": "Today is December 17, 2026, a day when soft sunlight streams onto the windowsill. Kiri was flipping through the little tidbits she had collected today. \"The symbol on the 'pound' key (#) is called an octothorpe...\" — This is the sentence I most want to remember today. Spending a quiet day is also a wonderful thing.",
+      "language_tag": "ZH + EN"
+    },
     {
       "date": "2026-12-16",
       "log_path": "logs/2026/12/2026-12-16.md",
