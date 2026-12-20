@@ -1,6 +1,14 @@
 {
-  "generated_at_utc": "2026-12-19T19:51:20.217780+00:00",
+  "generated_at_utc": "2026-12-20T20:07:10.448560+00:00",
   "records": [
+    {
+      "date": "2026-12-20",
+      "log_path": "logs/2026/12/2026-12-20.md",
+      "mood_record": "It's always the quiet ones.",
+      "zh_diary": "2026-12-20的日记。\n桐雾（Kiri）在想，幸福大概就是这些细碎的、不完美的日常。试着对镜子里的自己笑了一下，感觉还不错。\nGod is not mentioned once in the book of Esther.",
+      "translated_diary": "Diary entry for December 20, 2026.\nKiri was thinking that happiness is probably made up of these small, imperfect everyday moments. I tried smiling at myself in the mirror, and it felt pretty good.\nGod is not mentioned once in the Book of Esther.",
+      "language_tag": "ZH + EN"
+    },
     {
       "date": "2026-12-19",
       "log_path": "logs/2026/12/2026-12-19.md",
