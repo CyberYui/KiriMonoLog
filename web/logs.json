@@ -1,6 +1,14 @@
 {
-  "generated_at_utc": "2026-12-20T20:07:10.448560+00:00",
+  "generated_at_utc": "2026-12-21T23:03:00.696456+00:00",
   "records": [
+    {
+      "date": "2026-12-21",
+      "log_path": "logs/2026/12/2026-12-21.md",
+      "mood_record": "You have as many hours in a day as the people you admire most.",
+      "zh_diary": "今天是2026-12-21，一个淡淡阳光洒进窗台的日子。桐雾（Kiri）翻着今天收集的小碎片，「You have as many hours in a day as the people you admire most.」——这是我今天最想记住的一句话。安静地度过一天，也是一种了不起的事。",
+      "translated_diary": "今日は2026年12月21日。かすかな陽光が窓辺に差し込む日だ。桐霧（キリ）は今日集めた小さな断片をめくっている。「あなたの一日には、あなたが最も尊敬する人と同じだけの時間がある。」——今日一番覚えたい言葉だ。静かに一日を過ごすのも、素晴らしいことだ。",
+      "language_tag": "ZH + JP"
+    },
     {
       "date": "2026-12-20",
       "log_path": "logs/2026/12/2026-12-20.md",
