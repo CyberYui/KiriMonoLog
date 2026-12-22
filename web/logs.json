@@ -1,6 +1,14 @@
 {
-  "generated_at_utc": "2026-12-21T23:03:00.696456+00:00",
+  "generated_at_utc": "2026-12-22T21:29:59.667769+00:00",
   "records": [
+    {
+      "date": "2026-12-22",
+      "log_path": "logs/2026/12/2026-12-22.md",
+      "mood_record": "Work is never as important as you think it is.",
+      "zh_diary": "2026-12-22，桐雾（Kiri）在夜晚的灯光下整理心情。翻开日历才发现，时间真的过得比想象中快。Work is never as important as you think it is.",
+      "translated_diary": "2026년 12월 22일, 키리(Kiri)는 밤의 조명 아래에서 마음을 가다듬고 있습니다. 달력을 펼쳐 보니 시간이 정말 생각보다 빨리 흘렀다는 것을 깨달았다. 일은 결코 당신이 생각하는 만큼 중요하지 않아요.",
+      "language_tag": "ZH + KO"
+    },
     {
       "date": "2026-12-21",
       "log_path": "logs/2026/12/2026-12-21.md",
